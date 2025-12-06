@@ -1,0 +1,6 @@
+[
+{"id":1,"res":"Zombie/Z1","animator":"Animator/Zombie/Aggressive","atk":5,"moveSpeed":4,"rotateSpeed":200,"hp":10,"atkOffset":5,"reward":30},
+{"id":2,"res":"Zombie/Z2","animator":"Animator/Zombie/Broken","atk":4,"moveSpeed":4,"rotateSpeed":200,"hp":8,"atkOffset":4,"reward":30},
+{"id":3,"res":"Zombie/Z3","animator":"Animator/Zombie/Crawl","atk":10,"moveSpeed":3,"rotateSpeed":200,"hp":20,"atkOffset":6,"reward":60},
+{"id":4,"res":"Zombie/Z4","animator":"Animator/Zombie/Calm","atk":20,"moveSpeed":2,"rotateSpeed":200,"hp":40,"atkOffset":8,"reward":100}
+]

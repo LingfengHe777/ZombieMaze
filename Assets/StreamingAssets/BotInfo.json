@@ -1,0 +1,11 @@
+[
+{"id":1,"name":"加农炮1","money":200,"atk":8,"atkRange":8,"offsetTime":1,"nextLev":2,"imgRes":"BotImg/1_1","res":"Bot/1_1","atkType":1,"eff":"eff/Fire1"},
+{"id":2,"name":"加农炮2","money":300,"atk":16,"atkRange":8,"offsetTime":1,"nextLev":3,"imgRes":"BotImg/1_2","res":"Bot/1_2","atkType":1,"eff":"eff/Fire1"},
+{"id":3,"name":"加农炮3","money":400,"atk":32,"atkRange":8,"offsetTime":1,"nextLev":0,"imgRes":"BotImg/1_3","res":"Bot/1_3","atkType":1,"eff":"eff/Fire1"},
+{"id":4,"name":"激光炮1","money":200,"atk":2,"atkRange":10,"offsetTime":0.2,"nextLev":5,"imgRes":"BotImg/2_1","res":"Bot/2_1","atkType":1,"eff":"eff/Fire1"},
+{"id":5,"name":"激光炮2","money":300,"atk":4,"atkRange":10,"offsetTime":0.2,"nextLev":6,"imgRes":"BotImg/2_2","res":"Bot/2_2","atkType":1,"eff":"eff/Fire1"},
+{"id":6,"name":"激光炮3","money":400,"atk":6,"atkRange":10,"offsetTime":0.2,"nextLev":0,"imgRes":"BotImg/2_3","res":"Bot/2_3","atkType":1,"eff":"eff/Fire1"},
+{"id":7,"name":"方尖碑1","money":200,"atk":5,"atkRange":15,"offsetTime":0.5,"nextLev":8,"imgRes":"BotImg/3_1","res":"Bot/3_1","atkType":2,"eff":"eff/Fire2"},
+{"id":8,"name":"方尖碑2","money":300,"atk":10,"atkRange":15,"offsetTime":0.5,"nextLev":9,"imgRes":"BotImg/3_2","res":"Bot/3_2","atkType":2,"eff":"eff/Fire2"},
+{"id":9,"name":"方尖碑3","money":400,"atk":20,"atkRange":15,"offsetTime":0.5,"nextLev":0,"imgRes":"BotImg/3_3","res":"Bot/3_3","atkType":2,"eff":"eff/Fire2"}
+]

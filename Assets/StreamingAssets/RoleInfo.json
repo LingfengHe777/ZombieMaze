@@ -1,0 +1,8 @@
+[
+{"id":1,"res":"Role/engineer","atk":8,"tips":"工程师","lockMoney":0,"type":1,"hitEff":"Eff/2"},
+{"id":2,"res":"Role/officer","atk":10,"tips":"警察","lockMoney":0,"type":2,"hitEff":"Eff/1"},
+{"id":3,"res":"Role/gunner","atk":3,"tips":"士兵","lockMoney":200,"type":2,"hitEff":"Eff/1"},
+{"id":4,"res":"Role/flammer","atk":4,"tips":"火枪手","lockMoney":300,"type":2,"hitEff":"Eff/3"},
+{"id":5,"res":"Role/sniper","atk":20,"tips":"狙击手","lockMoney":400,"type":2,"hitEff":"Eff/1"},
+{"id":6,"res":"Role/heavy","atk":5,"tips":"机枪手","lockMoney":500,"type":2,"hitEff":"Eff/1"}
+]

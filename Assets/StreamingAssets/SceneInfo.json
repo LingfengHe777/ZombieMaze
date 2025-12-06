@@ -1,0 +1,5 @@
+[
+{"id":1,"imgRes":"SceneImage/1","name":"鬼哭坪","sceneName":"GameScene1","summary":"试招| 地形平坦，空间宽阔","sceneGold":200,"towerHP":100,"maxRound":5},
+{"id":2,"imgRes":"SceneImage/2","name":"荒魂冢","sceneName":"GameScene2","summary":"交锋| 空间狭小，前后夹击","sceneGold":400,"towerHP":100,"maxRound":10},
+{"id":3,"imgRes":"SceneImage/3","name":"乱葬岗","sceneName":"GameScene3","summary":"决战| 祝你好运（小心被偷家！）","sceneGold":800,"towerHP":100,"maxRound":10}
+]
